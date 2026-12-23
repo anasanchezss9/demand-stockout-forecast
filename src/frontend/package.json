@@ -1,0 +1,28 @@
+{
+  "name": "farol-preditivo-latam",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Demand beacon demo: country x category stockout and inventory forecasts, plan simulator and a simulated Genie chat (fictional data), bilingual EN/PT, Databricks Apps.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.10.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.1.0-dev.20261102.1",
+    "vite": "^8.3.5"
+  }
+}

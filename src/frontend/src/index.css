@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fff7ed;
+  --color-brand-100: #ffedd5;
+  --color-brand-200: #fed7aa;
+  --color-brand-300: #fdba74;
+  --color-brand-400: #fb923c;
+  --color-brand-500: #ea7600;
+  --color-brand-600: #d1620a;
+  --color-brand-700: #b04a08;
+  --color-brand-800: #8a3c0d;
+  --color-brand-900: #5f2c0c;
+
+  --color-ok-50: #effaf1;
+  --color-ok-100: #d6f2db;
+  --color-ok-500: #2f9e44;
+  --color-ok-700: #1f7431;
+
+  --color-warn-50: #fff8e6;
+  --color-warn-100: #feecc0;
+  --color-warn-500: #f0a400;
+  --color-warn-700: #9a6700;
+
+  --color-bad-50: #fff0f0;
+  --color-bad-100: #ffd9d9;
+  --color-bad-500: #e03b3b;
+  --color-bad-700: #a61e1e;
+
+  --color-ink-50: #f8fafc;
+  --color-ink-100: #f1f5f9;
+  --color-ink-200: #e2e8f0;
+  --color-ink-300: #cbd5e1;
+  --color-ink-400: #94a3b8;
+  --color-ink-500: #64748b;
+  --color-ink-600: #475569;
+  --color-ink-700: #334155;
+  --color-ink-800: #1e293b;
+  --color-ink-900: #0f172a;
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #fbfaf9 0%, #f5f2ef 100%);
+  color: var(--color-ink-800);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-ink-300) transparent;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fadeUp 0.4s ease both;
+}
+
+@keyframes glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(224, 59, 59, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(224, 59, 59, 0);
+  }
+}
+.animate-glow {
+  animation: glow 1.8s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+.animate-blink {
+  animation: blink 1s ease-in-out infinite;
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+.animate-flow {
+  stroke-dasharray: 6 4;
+  animation: flow 1s linear infinite;
+}
